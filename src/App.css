@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+.header-div {
+  background : radial-gradient(
+    circle at 20% 30%,
+    rgba(72, 49, 11, 0.314),
+    transparent 70%
+  ),#0c0b0a;
+  position: relative;
+  display:flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.header-div::after{
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 0.1px;
+  width: 100%;
+  background-color: rgba(235, 226, 226, 0.299);
+}
+
+.header-right-button {
+  display: flex;
+  gap: 2rem;
+}
+
+button.signUp,button.signIn{
+  background-color: rgba(255, 247, 247, 0.87);
+  border-radius: 3rem;
+  padding: 8px 30px;
+  font: 16px 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 500;
+}
+
+.move-to-parts {
+  display: flex;
+  gap: 2rem;
+}
+
+button.about, button.categories, button.contactUs{
+  background: none;
+  border: none;
+  color: rgba(255, 247, 247, 0.663);
+  font: 16px 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.hero-section {
+  display: flex;
+  gap: 3rem;
+}

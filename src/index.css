@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    /* Dark sophisticated theme */
+    --background: 20 15% 8%;
+    --foreground: 40 20% 95%;
+
+    --card: 20 15% 12%;
+    --card-foreground: 40 20% 95%;
+
+    --popover: 20 15% 12%;
+    --popover-foreground: 40 20% 95%;
+
+    --primary: 40 20% 95%;
+    --primary-foreground: 20 15% 8%;
+
+    --secondary: 20 12% 16%;
+    --secondary-foreground: 40 20% 85%;
+
+    --muted: 20 12% 20%;
+    --muted-foreground: 40 15% 55%;
+
+    --accent: 35 80% 55%;
+    --accent-foreground: 20 15% 8%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 30 10% 22%;
+    --input: 30 10% 22%;
+    --ring: 35 80% 55%;
+
+    --radius: 0.5rem;
+
+    /* Category-specific colors - rich editorial tones */
+    --tech: 220 80% 60%;
+    --tech-glow: 220 80% 60% / 0.2;
+    
+    --business: 35 85% 55%;
+    --business-glow: 35 85% 55% / 0.2;
+    
+    --sports: 0 75% 55%;
+    --sports-glow: 0 75% 55% / 0.2;
+    
+    --health: 160 60% 45%;
+    --health-glow: 160 60% 45% / 0.2;
+    
+    --entertainment: 280 70% 60%;
+    --entertainment-glow: 280 70% 60% / 0.2;
+
+    /* Classic editorial accents */
+    --gold: 35 80% 55%;
+    --cream: 40 30% 92%;
+    --ink: 20 15% 8%;
+    --sepia: 30 50% 45%;
+  }
+}
+
+body {
+  margin-left: 8rem;
+  margin-right: 8rem;
+  background : 
+  radial-gradient(
+      circle at 30% 40%,
+      rgba(72, 49, 11, 0.4),
+      transparent 100%
+    ),
+    linear-gradient(
+      to right,
+      rgba(0, 0, 0, 0.83),
+      transparent
+    ),
+    #0c0b0a;
+}
