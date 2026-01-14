@@ -45,7 +45,9 @@ function App() {
       </div>
 
       <div id='categoriesSection' className='categories-section'>
-        <h2>The Sections</h2>
+        <div className='section-diamond'>
+          <h2>THE SECTIONS  </h2>
+        </div>
         <h1>Five Pillars Of</h1> 
         <h1>Truth</h1>
       </div>

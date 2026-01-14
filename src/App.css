@@ -176,3 +176,43 @@ button.browseSections{
   width: 1px;
   background-color: rgb(248, 200, 27);
 }
+
+.categories-section {
+  margin-top: 5rem;
+  text-align: center;
+}
+
+.section-diamond {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.section-diamond::before,.section-diamond::after {
+  content:"";
+  display: inline-block;;
+  width: 0.5rem;
+  height: 0.5rem;
+  background-color: rgb(250, 206, 95);
+  transform: rotate(45deg);
+}
+
+.categories-section h2 {
+  color: rgb(252, 199, 64);
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  letter-spacing: 3px;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.categories-section h2::before,.categories-section h2::after {
+  content: "";
+  margin-right: 1rem;
+  display: inline-block;
+  height: 2px;
+  width: 3rem;
+  background-color: rgb(252, 199, 64);
+  vertical-align: middle;
+}
