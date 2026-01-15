@@ -193,9 +193,10 @@ button.browseSections{
 .section-diamond::before,.section-diamond::after {
   content:"";
   display: inline-block;;
-  width: 0.5rem;
-  height: 0.5rem;
-  background-color: rgb(250, 206, 95);
+  width: 0.8rem;
+  height: 0.8rem;
+  background: rgb(48, 40, 22);;
+  border: 2px solid rgb(250, 206, 95);
   transform: rotate(45deg);
 }
 
@@ -210,9 +211,28 @@ button.browseSections{
 .categories-section h2::before,.categories-section h2::after {
   content: "";
   margin-right: 1rem;
+  margin-left: 1rem;
   display: inline-block;
   height: 2px;
   width: 3rem;
   background-color: rgb(252, 199, 64);
   vertical-align: middle;
+}
+
+.categories-section h1 {
+  color: white;
+  font-size: 4rem;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-weight: bold;
+}
+
+.truth {
+  color: rgb(250, 206, 95);
+  font-size: 4rem;
+  font-style: italic;
+}
+
+.category-tagline {
+  font-size: 1.2rem;
+  color: rgb(242, 202, 161);
 }

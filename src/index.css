@@ -1,7 +1,5 @@
 @import "tailwindcss";
 
-
-
 body {
   margin-left: 8rem;
   margin-right: 8rem;
@@ -17,4 +15,5 @@ body {
       transparent
     ),
     #0c0b0a;
+    min-height: 200vh;
 }
