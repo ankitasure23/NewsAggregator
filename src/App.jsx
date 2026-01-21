@@ -4,6 +4,9 @@ import newsnestImage from "./assets/newsnest.jpg";
 import Play from "./assets/play.svg";
 import Arrow from "./assets/side-arrow.svg";
 import Browse from "./assets/browse.svg";
+import CategoryCard from "./Components/CategoryCard.jsx";
+import { categories } from "./assets/categories.js";
+
 
 function App() {
   return (
@@ -75,7 +78,17 @@ function App() {
           <h2>THE SECTIONS</h2>
         </div>
         <h1>Areas Of <span className="truth">Insight</span></h1>
-        <div className="category-tagline">Expertly curated coverage across the topics that matter most. Each section, a window into what shapes our world.</div>
+        <div className="category-tagline"><p>Expertly curated coverage across the topics that matter most. Each section, a window into what shapes our world.</p></div>
+        <div className="card-container">
+          {categories.map((category) => (
+            <CategoryCard
+              key={category.id}
+              title={category.title}
+              description={category.description}
+              icon={category.icon}
+            />
+          ))}
+        </div>
       </div>
 
       <div id="aboutSection" className="about-section"></div>

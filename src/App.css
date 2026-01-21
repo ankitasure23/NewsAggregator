@@ -232,7 +232,31 @@ button.browseSections{
   font-style: italic;
 }
 
-.category-tagline {
+.category-tagline p{
   font-size: 1.2rem;
   color: rgb(242, 202, 161);
+  max-width: 40rem;
+  margin: 1rem auto 0 auto;
 }
+
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 5rem;
+  margin-top: 3rem;
+}
+
+.cardLayout {
+  padding: 5rem;
+  background-color: transparent;
+  border: 1px solid rgb(250, 206, 95);
+  border-radius: 3rem;
+  width: 20rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  color: rgb(242, 202, 161);
+}
+
+
+
+
