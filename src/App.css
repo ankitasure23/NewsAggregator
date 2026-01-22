@@ -257,6 +257,131 @@ button.browseSections{
   color: rgb(242, 202, 161);
 }
 
+.section-square {
+  display: flex;
+  justify-content: center;
+  align-items:center;
+  gap:1rem;
+  margin-bottom: 1rem;
+}
 
+.section-square::before , .section-square::after {
+  content: "";
+  display: inline-block;
+  width: 0.8rem;
+  height: 0.8rem;
+  transform: rotate(0deg);
+  background: rgb(255, 208, 88);
+  border: 2px solid rgb(255, 208, 88);
+}
 
+.section-square h2 {
+  color: rgb(255, 208, 88);
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  letter-spacing: 3px;
+  font-size: 1rem;
+}
 
+.section-square h2::before,.section-square h2::after {
+  content: "";
+  margin-right: 1rem;
+  margin-left: 1rem;
+  display: inline-block;
+  height: 2px;
+  width: 5rem;
+  background-color: rgb(255, 208, 88);
+  vertical-align: middle;
+}
+
+.about-subHeading h1{
+  text-align: center;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color: white;
+  font-weight: bold;
+  font-size: 3rem;
+}
+
+.about-subHeading h1 span{
+  color: rgb(249, 201, 81);
+  font-style: italic;
+}
+
+.about-content {
+  display: flex;
+  gap: 10rem;
+  margin-top: 3rem;
+  flex-direction: row;
+  max-width: fit-content;
+}
+
+.aboutPrinciple{
+  color: rgb(148, 139, 116);
+  font-size: 1.5rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.aboutPrinciple::before {
+  content: "";
+  display: block;
+  height: 10rem;
+  width: 2px;
+  background-color: rgb(249, 201, 81);
+  position: absolute;
+  margin-left: -1rem;
+}
+
+.about-mainPara{
+  color: rgb(163, 158, 144);
+  font-size: 1.2rem;
+  margin-top: 4rem;
+  line-height: 1.6;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.about-SubPara , .about-PhilPara {
+   color: rgb(163, 158, 144);
+   font-size: 1.2rem;
+   margin-top: 2rem;
+   line-height: 1.6;
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.features-card {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(252, 199, 64, 0.35);
+  border-radius: 1.25rem;
+  padding: 2.5rem;
+  backdrop-filter: blur(6px);
+}
+
+.features-title {
+  font-family: serif;
+  font-size: 1.5rem;
+  color: rgb(252, 199, 64);
+  margin-bottom: 1.75rem;
+  letter-spacing: 1px;
+}
+
+.features-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.features-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.feature-dot {
+  width: 6px;
+  height: 6px;
+  background-color: rgb(252, 199, 64);
+  transform: rotate(45deg);
+  margin-top: 0.45rem;
+  flex-shrink: 0;
+}
