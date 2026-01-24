@@ -540,4 +540,30 @@ button.browseSections{
   color: rgba(255, 255, 255, 0.6);
 }
 
+.backToTop {
+  position: fixed;
+  bottom: 2.5rem;
+  right: 2.5rem;
+  width: 42px;
+  height: 42px;
+  border: 1px solid rgba(252, 199, 64, 0.6);
+  background: rgba(0, 0, 0, 0.75);
+  color: rgb(252, 199, 64);
+  font-size: 1.1rem;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(6px);
+}
+
+.backToTop.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.backToTop:hover {
+  background: rgba(252, 199, 64, 0.1);
+  transform: translateY(-3px);
+}
 

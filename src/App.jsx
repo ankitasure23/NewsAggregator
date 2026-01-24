@@ -6,6 +6,7 @@ import Arrow from "./assets/side-arrow.svg";
 import Browse from "./assets/browse.svg";
 import CategoryCard from "./Components/CategoryCard.jsx";
 import { categories } from "./assets/categories.js";
+import BackToTop from "./Components/BackToTop.jsx";
 
 
 function App() {
@@ -195,8 +196,8 @@ function App() {
     <p>© 2025 NewsNest. Curated with purpose.</p>
   </div>
 
-</footer>
-
+      </footer>
+      <BackToTop />
     </>
   );
 }
