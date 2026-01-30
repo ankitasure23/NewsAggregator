@@ -1,0 +1,66 @@
+body,html {
+  overflow: hidden;
+}
+
+/* PAGE CONTAINER */
+.reels-container {
+  height: 100vh;
+  overflow-y: scroll;
+  scroll-snap-type: y mandatory;
+  background: black;
+}
+
+
+/* SINGLE REEL */
+.reel {
+  height: 100vh;
+  width: 100%;
+  position: relative;
+  scroll-snap-align: start;
+  background: black;
+  overflow: hidden;
+}
+
+/* VIDEO */
+.reel-video {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+/* CAPTION OVERLAY */
+.reel-caption {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 1rem;
+  z-index: 2; /* 👈 THIS IS THE FIX */
+  color: white;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.9),
+    rgba(0, 0, 0, 0)
+  );
+  border: 2px solid red;
+
+}
+
+.reel-headline {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+.reel-bullets {
+  font-size: 0.85rem;
+  opacity: 0.9;
+  margin-bottom: 0.4rem;
+}
+
+.reel-source {
+  font-size: 0.75rem;
+  opacity: 0.6;
+}
